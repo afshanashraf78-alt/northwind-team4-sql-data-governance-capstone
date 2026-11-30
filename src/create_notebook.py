@@ -8,7 +8,7 @@ nb['metadata']={'kernelspec':{'display_name':'Python 3','language':'python','nam
 cells=[]
 cells.append(nbf.v4.new_markdown_cell("""# Team 4 Capstone — Northwind Sales & Data Governance Audit
 
-**Team:** Khadija (SQL / business analysis), Afshan Ashraf (quality & governance), Fizza (visualization / write-up)  
+**Submitted by:** Afshan Ashraf  
 **Dataset:** Northwind SQLite tutorial database from `jpwhite3/northwind-SQLite3` (MIT license notice in `data/`).  
 **Goal:** Answer sales and delivery questions while measuring the reliability and sensitivity of the underlying data.
 

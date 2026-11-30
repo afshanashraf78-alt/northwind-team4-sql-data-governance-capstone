@@ -172,7 +172,7 @@ summary.append(Paragraph('1. Resolve the 21 missing shipment statuses; add expli
 summary.append(Paragraph('Confidence: <b>High for reproducibility within this database</b> (SQL is provided); <b>low for transfer to an actual business</b> until the real source, currency, sampling process, and definitions are confirmed. Revenue uses line UnitPrice × Quantity × (1 − Discount); late means ShippedDate > RequiredDate.',styles['SmallN']))
 summary.append(Spacer(1,2*mm))
 summary.append(Image(str(CHARTS/'sales_by_category.png'),width=95*mm,height=48*mm))
-summary.append(Paragraph('Source: jpwhite3/northwind-SQLite3 Northwind tutorial database; MIT license notice included. Prepared by Khadija, Afshan Ashraf, and Fizza. See report.md and sql/ for methods, full results, and checks.',styles['SmallN']))
+summary.append(Paragraph('Source: jpwhite3/northwind-SQLite3 Northwind tutorial database; MIT license notice included. Submitted by Afshan Ashraf. See report.md and sql/ for methods, full results, and checks.',styles['SmallN']))
 SimpleDocTemplate(str(pdf_path),pagesize=A4,rightMargin=15*mm,leftMargin=15*mm,topMargin=10*mm,bottomMargin=9*mm,title='Northwind Capstone Executive Summary').build(summary)
 print('Outputs rebuilt at',OUT)
 print('orders',checks['order_rows'],'lines',checks['order_line_rows'],'sales',round(checks['total_net_sales'],2),'late%',round(late_pct,2))
