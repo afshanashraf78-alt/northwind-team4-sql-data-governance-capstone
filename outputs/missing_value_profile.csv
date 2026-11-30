@@ -1,0 +1,14 @@
+table,column,missing,rows,missing_pct
+Customers,Address,2,93,2.150537634408602
+Customers,City,2,93,2.150537634408602
+Customers,Region,2,93,2.150537634408602
+Customers,PostalCode,3,93,3.225806451612903
+Customers,Country,2,93,2.150537634408602
+Customers,Phone,2,93,2.150537634408602
+Customers,Fax,24,93,25.806451612903224
+Employees,ReportsTo,1,9,11.11111111111111
+Orders,ShippedDate,21,16282,0.1289767841788478
+Orders,ShipPostalCode,172,16282,1.0563812799410393
+Suppliers,Region,1,29,3.4482758620689653
+Suppliers,Fax,16,29,55.172413793103445
+Suppliers,HomePage,24,29,82.75862068965517
