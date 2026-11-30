@@ -1,7 +1,7 @@
 # Northwind Sales Analysis & Data Governance Audit
 
 **DataCamp Fellowship — Team 4 Capstone**  
-**Team:** Khadija · Afshan Ashraf · Fizza
+**Submitted by:** Afshan Ashraf
 
 This project answers commercial questions with SQL and audits whether the source data is complete, consistent, and handled responsibly. It implements the Northwind brief: sales by customer/product/category/destination/employee, delivery timeliness, data-quality checks, personal-data inventory, visual findings, and a manager-ready summary.
 

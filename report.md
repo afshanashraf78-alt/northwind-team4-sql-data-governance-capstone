@@ -1,7 +1,7 @@
 # Northwind Sales Analysis & Data Governance Audit
 
 **Team 4 Capstone Project**  
-**Team:** Khadija (SQL and business analysis) · Afshan Ashraf (data quality and governance audit) · Fizza (visualization and written findings)  
+**Submitted by:** Afshan Ashraf  
 **Dataset:** Northwind SQLite sample database, source repository `jpwhite3/northwind-SQLite3`  
 **Date:** 30 November 2026
 
